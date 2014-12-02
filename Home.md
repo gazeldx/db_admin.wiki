@@ -12,3 +12,5 @@ We love pull requests!
 3 Add a column, remove a column, add an index, remove a index.
 
 4 Auto detect the relations by model_id and query the related datas.
+
+5 to be continued...
