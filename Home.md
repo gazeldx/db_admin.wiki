@@ -11,6 +11,10 @@ We love pull requests!
 
 3 Add a column, remove a column, add an index, remove a index.
 
-4 Auto detect the relations by model_id and query the related datas.
+4 Auto detect the relations by model_id and query the related datas. Pop-up a div to show user the related data on an _id.
 
-5 to be continued...
+5 Create DB, tables, Switch Multiple DB.
+
+6 DB cloud in coding, needn't install.
+
+7 For you, to be continued...
