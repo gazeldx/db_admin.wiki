@@ -15,6 +15,8 @@ We love pull requests!
 
 5 Create DB, tables, Switch Multiple DB.
 
-6 DB cloud in coding, needn't install.
+6 Allowed connect from web. Pass user pass parameters from web.
 
-7 For you, to be continued...
+7 DB cloud in coding, needn't install.
+
+8 For you, to be continued...
