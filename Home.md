@@ -1,13 +1,11 @@
-Welcome to the ruby-db-admin wiki!
-
 We love pull requests!
 
 ## TODOS
-0 Edit or delete each line.
+0 Create table.
 
-1 Add link to row columns which are integer to filter the related datas.(Like where)
+1 Show caution if database is remote. Show caution when drop, truncation, or delete all data.
 
-2 Show caution if database is remote.
+2 Add link to row columns which are integer to filter the related datas.(Like where)
 
 3 Add a column, remove a column, add an index, remove a index.
 
@@ -15,8 +13,9 @@ We love pull requests!
 
 5 Create DB, tables, Switch Multiple DB.
 
-6 Allowed connect from web. Pass user pass parameters from web.
+### Others
+1 Allowed connect from web. Pass user pass parameters from web.
 
-7 DB cloud in coding, needn't install.
+2 DB cloud in coding, needn't install.
 
-8 For you, to be continued...
+...
