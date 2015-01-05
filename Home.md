@@ -1,7 +1,7 @@
 We love pull requests!
 
 ## TODOS
-0 Support select.
+0 Support select. Support update boolean and dateTime data. 
 
 1 Support team use one distribution in local network env.
 
