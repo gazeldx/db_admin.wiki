@@ -1,6 +1,8 @@
 # Ruby database admin
+
 ### Install SQLite native support
-CentOS: 
+CentOS: There still some problem for me to run ruby-db-admin with sqlite. You can modify `db_admin.rb` to use other database.
+   
 ```bash
 gem sqlite3 requires sqlite 3.6.16+. CentOS has v3.3.6. So we need install new version of SQLite manually.
 $ yum install sqlite-devel
