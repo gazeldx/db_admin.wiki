@@ -17,8 +17,7 @@ $ man sqlite3
 
 Ubuntu: 
 ```bash
-$ sudo apt-get install sqlite3
-$ apt-get install libsqlite3-dev
+$ sudo apt-get install sqlite3 libsqlite3-dev
 ```
 
 ## TODOS
