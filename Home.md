@@ -1,5 +1,5 @@
 # Ruby database admin
-### Install native support
+### Install SQLite native support
 CentOS: 
 ```bash
 $ yum install sqlite-devel
