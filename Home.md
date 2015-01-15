@@ -6,7 +6,8 @@ $ cd ruby-db-admin
 $ nohup ruby db_admin.rb &
 ```
 
-### Install SQLite native support()
+### Install SQLite native support(If use sqlite)
+You can modify `db_admin.rb` to use other database.
 
 Ubuntu: 
 ```bash
