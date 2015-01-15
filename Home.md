@@ -1,8 +1,15 @@
 # Ruby database admin
 ### Install native support
-CentOS: `$ yum install sqlite-devel`
+CentOS: 
+```bash
+$ yum install sqlite-devel
+```
 
-Ubuntu: `$ apt-get install libsqlite3-dev`
+Ubuntu: 
+```bash
+$ sudo apt-get install sqlite3
+$ apt-get install libsqlite3-dev
+```
 
 ## TODOS
 0 Support select. Support update boolean and dateTime data. 
