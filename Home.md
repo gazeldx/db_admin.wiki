@@ -1,5 +1,7 @@
 # Ruby database admin
+### Install native support
 CentOS: `$ yum install sqlite-devel`
+
 Ubuntu: `$ apt-get install libsqlite3-dev`
 
 ## TODOS
