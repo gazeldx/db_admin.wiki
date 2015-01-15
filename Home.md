@@ -3,6 +3,16 @@
 CentOS: 
 ```bash
 $ yum install sqlite-devel
+gem sqlite3 requires sqlite 3.6.16+. CentOS has v3.3.6
+$ cd /usr/local/src/
+$ wget "http://www.sqlite.org/sqlite-autoconf-3071000.tar.gz"
+$ tar xzf sqlite-autoconf-3071000.tar.gz
+$ cd sqlite-autoconf-3071000
+$ ./configure
+$ make
+$ make install
+We finished now. You can test by typing
+$ man sqlite3
 ```
 
 Ubuntu: 
