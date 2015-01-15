@@ -1,5 +1,11 @@
 # Ruby database admin
 
+Run ruby-db-admin as daemonize.
+```bash
+$ cd ruby-db-admin
+$ nohup ruby db_admin.rb &
+```
+
 ### Install SQLite native support
 CentOS: There still some problem for me to run ruby-db-admin with sqlite. You can modify `db_admin.rb` to use other database.
    
