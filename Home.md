@@ -2,8 +2,9 @@
 ### Install SQLite native support
 CentOS: 
 ```bash
+gem sqlite3 requires sqlite 3.6.16+. CentOS has v3.3.6. So we need install new version of SQLite manually.
 $ yum install sqlite-devel
-gem sqlite3 requires sqlite 3.6.16+. CentOS has v3.3.6
+
 $ cd /usr/local/src/
 $ wget "http://www.sqlite.org/sqlite-autoconf-3071000.tar.gz"
 $ tar xzf sqlite-autoconf-3071000.tar.gz
