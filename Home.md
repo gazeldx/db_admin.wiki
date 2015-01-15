@@ -7,14 +7,14 @@ $ nohup ruby db_admin.rb &
 ```
 
 ### Install SQLite native support(If use sqlite)
-You can modify `db_admin.rb` to use other database.
+You can modify [db_admin](./db_admin.rb) to use other database.
 
 Ubuntu: 
 ```bash
 $ sudo apt-get install sqlite3 libsqlite3-dev
 ```
 
-CentOS: There still a problem(`undefined symbol: sqlite3_initialize`) for me to run ruby-db-admin with sqlite on CentOS 5.9. You can modify `db_admin.rb` to use other database or try CentOS 6.x
+CentOS: There still a problem(`undefined symbol: sqlite3_initialize`) for me to run ruby-db-admin with sqlite on CentOS 5.9. You can use other databases or try CentOS 6.x
    
 ```bash
 gem sqlite3 requires sqlite 3.6.16+. CentOS has v3.3.6. So we need install new version of SQLite manually.
