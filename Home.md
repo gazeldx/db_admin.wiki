@@ -38,6 +38,8 @@ $ sudo apt-get install sqlite3 libsqlite3-dev
 
 3 Switch Multiple DB.
 
+4 No connect to sqlite as default.
+
 ### Others
 1 Allowed connect from web. Pass user pass parameters from web.
 
