@@ -36,17 +36,10 @@ Mac: Naturally support sqlite.
 ## TODOS
 0 Support select. Support update boolean and dateTime data. 
 
-1 Support team use one distribution in local network env.
+1 Show caution if database is remote.
 
-2 Show caution if database is remote.
-
-3 Switch Multiple DB.
-
-4 No connect to sqlite as default.
+...
 
 ### Others
 1 Allowed connect from web. Pass user pass parameters from web.
-
-2 DB cloud in coding, needn't install.
-
 ...
