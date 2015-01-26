@@ -39,7 +39,3 @@ Mac: Naturally support sqlite.
 1 Show caution if database is remote.
 
 ...
-
-### Others
-1 Allowed connect from web. Pass user pass parameters from web.
-...
