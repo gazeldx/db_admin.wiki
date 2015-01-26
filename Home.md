@@ -35,5 +35,3 @@ Mac: Naturally support sqlite.
 0 Support select. Support update boolean and dateTime data. 
 
 1 Show caution if database is remote.
-
-...
