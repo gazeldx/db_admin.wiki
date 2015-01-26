@@ -33,7 +33,7 @@ $ man sqlite3
 
 Mac: Naturally support sqlite.
 
-## TODOS
+## TODO
 0 Support select. Support update boolean and dateTime data. 
 
 1 Show caution if database is remote.
