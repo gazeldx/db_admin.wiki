@@ -34,6 +34,4 @@ $ man sqlite3
 Naturally support sqlite.
 
 ## TODO
-0 Support update boolean and dateTime data. 
-
-1 Show caution or title color is red if database is remote.
+1 Support update boolean and dateTime data. 
