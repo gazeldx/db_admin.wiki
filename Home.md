@@ -34,4 +34,5 @@ $ man sqlite3
 Naturally support sqlite.
 
 ## TODO
-1 Support update boolean and dateTime data. 
+1 Support remember connections before.
+2 Support update boolean and dateTime data. 
