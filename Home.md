@@ -1,39 +1,11 @@
 # Ruby database admin
 
-Run ruby-db-admin as daemonize.
-```bash
-$ cd ruby-db-admin
-$ nohup ruby db_admin.rb &
-```
+## TODOs
 
-### Install SQLite native support(If use SQLite)
-#### Ubuntu: 
-```bash
-$ sudo apt-get install sqlite3 libsqlite3-dev
-```
+1 Support update boolean and dateTime data when double click. For dateTime data, we just need to remove the ' +800' tail.
 
-#### CentOS: 
-There still a problem(`undefined symbol: sqlite3_initialize`) for me to run ruby-db-admin with sqlite on CentOS 5.9. You can use other databases or try CentOS 6.x
-   
-```bash
-gem sqlite3 requires sqlite 3.6.16+. CentOS has v3.3.6. So we need install new version of SQLite manually.
-$ yum install sqlite-devel
+2 Default value (Time.now) for created_at and updated_at should be inserted automatically.
 
-$ cd /usr/local/src/
-$ wget "http://www.sqlite.org/sqlite-autoconf-3071000.tar.gz"
-$ tar xzf sqlite-autoconf-3071000.tar.gz
-$ cd sqlite-autoconf-3071000
-$ ./configure
-$ make
-$ make install
-We finished now. You can test by typing
-$ man sqlite3
-```
+3 'Double-click to modify this value' tooltip in data list page.
 
-#### Mac: 
-Naturally support sqlite.
-
-## TODO
-1 Support remember connections before.
-
-2 Support update boolean and dateTime data. 
+...
